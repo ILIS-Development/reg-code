@@ -1,3 +1,11 @@
+ABOUT THIS COPY
+This repository is a fork of FAO's SOLA Registry repository:
+https://github.com/SOLA-FAO/code
+It is maintained by ILIS-Development, and the code may differ from FAO's.
+This is not an official FAO project. See LICENSE.
+
+----------------------------------------------------------------------
+
 Solutions for Open Land Administration (SOLA) is an open source
 software system that aims to make computerised cadastre and
 registration systems more affordable and more sustainable in developing
